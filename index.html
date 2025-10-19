@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Dearest Friend ❤️</title>
+    <style>
+        /* Global Styles */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&family=Sacramento&display=swap');
+        
+        :root {
+            --primary: #6a89cc;
+            --secondary: #b8e0f6;
+            --accent: #4a69bd;
+            --dark: #2f3542;
+            --light: #f1f2f6;
+            --gold: #ffd700;
+            --friendship: #82ccdd;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            overflow-x: hidden;
+            background-image: radial-gradient(circle at 10% 20%, rgba(200, 220, 255, 0.2) 0%, rgba(255, 255, 255, 0.1) 90%);
+        }
+        
+        /* Ribbon Overlay */
+        .ribbon-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            transition: all 0.5s ease;
+        }
+        
+        .ribbon-overlay.hidden {
+            transform: translateY(-100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .birthday-ribbon {
+            width: 80%;
+            max-width: 600px;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            position: relative;
+            transform: scale(0.9);
+            animation: ribbonAppear 0.8s forwards 0.5s;
+            color: var(--dark);
+        }
+        
+        @keyframes ribbonAppear {
+            to { transform: scale(1); }
+        }
+        
+        .ribbon-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        
+        .ribbon-message {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .ribbon-wishes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+        }
+        
+        .wish-bubble {
+            background: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .open-ribbon-btn {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(106, 137, 204, 0.4);
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .open-ribbon-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(106, 137, 204, 0.6);
+        }
+        
+        .open-ribbon-btn:active {
+            transform: translateY(1px);
+        }
+        
+        .open-ribbon-btn::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 25%, rgba(255, 255, 255, 0.3) 50%, transparent 75%);
+            background-size: 200% 100%;
+            animation: shine 2s infinite;
+        }
+        
+        @keyframes shine {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 30px rgba(106, 137, 204, 0.3);
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="rgba(255,255,255,0.1)" d="M0,0 L100,0 L100,100 Q50,80 0,100 Z"></path></svg>');
+            background-size: 100% 100%;
+            opacity: 0.2;
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 1;
+            animation: pulse 2s infinite alternate;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.05); }
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            padding: 2rem;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+            backdrop-filter: blur(5px);
+            animation: fadeIn 1.5s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .hero h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        
+        /* Photo Gallery */
+        .photo-gallery {
+            padding: 4rem 2rem;
+            background-color: white;
+        }
+        
+        .gallery-title {
+            text-align: center;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 2rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            aspect-ratio: 1/1;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+            color: white;
+            padding: 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-caption {
+            transform: translateY(0);
+        }
+        
+        /* Friendship Messages */
+        .friendship-messages {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--secondary), var(--light));
+            position: relative;
+        }
+        
+        .friendship-messages::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 20px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,0 Q50,10 100,0 L100,10 L0,10 Z" fill="white"/></svg>');
+            background-size: 100% 100%;
+        }
+        
+        .messages-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .message {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .message:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .message::before {
+            content: """;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(106, 137, 204, 0.1);
+            font-family: serif;
+            line-height: 1;
+            z-index: 0;
+        }
+        
+        .message h3 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .message p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Special Features */
+        .special-features {
+            padding: 4rem 2rem;
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .feature:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .feature h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature p {
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+        
+        /* Memory Timeline */
+        .timeline {
+            padding: 4rem 2rem;
+            background-color: white;
+            position: relative;
+        }
+        
+        .timeline::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background-color: var(--secondary);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            width: calc(50% - 40px);
+        }
+        
+        .timeline-item:nth-child(odd) {
+            margin-left: auto;
+            text-align: right;
+            padding-right: 60px;
+        }
+        
+        .timeline-item:nth-child(even) {
+            text-align: left;
+            padding-left: 60px;
+        }
+        
+        .timeline-date {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 10px rgba(106, 137, 204, 0.3);
+        }
+        
+        .timeline-content {
+            background-color: var(--light);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            content: "";
+            position: absolute;
+            right: -10px;
+            top: 20px;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-left: 10px solid var(--light);
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content::after {
+            content: "";
+            position: absolute;
+            left: -10px;
+            top: 20px;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-right: 10px solid var(--light);
+        }
+        
+        .timeline-marker {
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            border: 4px solid white;
+            box-shadow: 0 0 0 4px var(--secondary);
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-marker {
+            right: -50px;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-marker {
+            left: -50px;
+        }
+        
+        /* Interactive Elements */
+        .heart-cursor {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background-color: var(--primary);
+            border-radius: 50%;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            mix-blend-mode: multiply;
+            z-index: 9999;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        body:hover .heart-cursor {
+            opacity: 0.7;
+        }
+        
+        .confetti-button {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(106, 137, 204, 0.4);
+            margin: 2rem auto;
+            display: block;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .confetti-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(106, 137, 204, 0.6);
+        }
+        
+        .confetti-button:active {
+            transform: translateY(1px);
+        }
+        
+        .confetti-button::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 25%, rgba(255, 255, 255, 0.3) 50%, transparent 75%);
+            background-size: 200% 100%;
+            animation: shine 2s infinite;
+        }
+        
+        @keyframes shine {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            position: relative;
+        }
+        
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 20px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,10 Q50,0 100,10 L100,0 L0,0 Z" fill="white"/></svg>');
+            background-size: 100% 100%;
+        }
+        
+        .footer-heart {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        /* SURPRISE MODAL - The Ultimate Emotional Experience */
+        .surprise-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 99999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 1s ease;
+        }
+        
+        .surprise-modal.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .surprise-container {
+            background: linear-gradient(135deg, #000428, #004e92);
+            color: white;
+            width: 90%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            border-radius: 20px;
+            padding: 2rem;
+            position: relative;
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.5);
+            border: 2px solid var(--gold);
+            transform: scale(0.8);
+            transition: transform 1s ease;
+        }
+        
+        .surprise-modal.active .surprise-container {
+            transform: scale(1);
+        }
+        
+        .close-surprise {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .close-surprise:hover {
+            transform: rotate(90deg);
+        }
+        
+        .surprise-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .surprise-header h2 {
+            font-family: 'Sacramento', cursive;
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        
+        .surprise-header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        .surprise-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .surprise-letter {
+            background: rgba(0, 0, 0, 0.3);
+            border-left: 3px solid var(--gold);
+            padding: 1.5rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+        
+        .surprise-letter::before {
+            content: """;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 5rem;
+            color: rgba(255, 215, 0, 0.1);
+            font-family: serif;
+            line-height: 1;
+            z-index: 0;
+        }
+        
+        .surprise-letter p {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .surprise-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 2rem 0;
+        }
+        
+        .surprise-images img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .surprise-images img:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+            z-index: 1;
+        }
+        
+        .memory-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            text-align: center;
+        }
+        
+        .memory-box h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+        
+        .surprise-footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .surprise-footer p {
+            font-family: 'Sacramento', cursive;
+            font-size: 2rem;
+            color: var(--gold);
+        }
+        
+        /* Floating elements in surprise modal */
+        .floating-hearts-modal {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .floating-heart-modal {
+            position: absolute;
+            color: var(--gold);
+            font-size: 1.5rem;
+            animation: float-up-modal linear infinite;
+            opacity: 0.6;
+        }
+        
+        @keyframes float-up-modal {
+            to { transform: translateY(-100vh) rotate(360deg); }
+        }
+        
+        /* Golden particles */
+        .gold-particle {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background-color: var(--gold);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        /* NEW: Friendship Section */
+        .friendship-qualities {
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--friendship), var(--light));
+            text-align: center;
+        }
+        
+        .qualities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .quality-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .quality-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .quality-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+        }
+        
+        .quality-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .quality-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .quality-card p {
+            color: var(--dark);
+            opacity: 0.8;
+            line-height: 1.6;
+        }
+        
+        /* NEW: Feedback Button */
+        .feedback-button {
+            background: linear-gradient(135deg, var(--gold), #ff9f43);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 159, 67, 0.4);
+            margin: 2rem auto;
+            display: block;
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feedback-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 159, 67, 0.6);
+        }
+        
+        .feedback-button:active {
+            transform: translateY(1px);
+        }
+        
+        .feedback-button::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 25%, rgba(255, 255, 255, 0.3) 50%, transparent 75%);
+            background-size: 200% 100%;
+            animation: shine 2s infinite;
+        }
+        
+        /* NEW: Friendship Quote Section */
+        .friendship-quotes {
+            padding: 4rem 2rem;
+            background-color: white;
+        }
+        
+        .quote-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .quote {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            position: relative;
+            padding: 0 2rem;
+        }
+        
+        .quote::before, .quote::after {
+            content: """;
+            font-size: 4rem;
+            color: var(--secondary);
+            position: absolute;
+            opacity: 0.5;
+        }
+        
+        .quote::before {
+            top: -1rem;
+            left: 0;
+        }
+        
+        .quote::after {
+            bottom: -2rem;
+            right: 0;
+        }
+        
+        .quote-author {
+            font-style: italic;
+            color: var(--dark);
+            opacity: 0.7;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .ribbon-title {
+                font-size: 2rem;
+            }
+            
+            .ribbon-message {
+                font-size: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: calc(100% - 80px);
+                margin-left: 80px;
+                text-align: left;
+                padding-left: 20px;
+            }
+            
+            .timeline-item:nth-child(odd) {
+                margin-left: 80px;
+                text-align: left;
+                padding-right: 0;
+            }
+            
+            .timeline-item:nth-child(odd) .timeline-marker,
+            .timeline-item:nth-child(even) .timeline-marker {
+                left: -40px;
+            }
+            
+            .timeline-item:nth-child(odd) .timeline-content::after,
+            .timeline-item:nth-child(even) .timeline-content::after {
+                left: -10px;
+                border-right: 10px solid var(--light);
+                border-left: none;
+            }
+            
+            .surprise-header h2 {
+                font-size: 2.5rem;
+            }
+            
+            .quote {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Ribbon Overlay -->
+    <div class="ribbon-overlay" id="ribbonOverlay">
+        <div class="birthday-ribbon">
+            <h2 class="ribbon-title">Happy Birthday My Dearest Friend! 🎉</h2>
+            <p class="ribbon-message">Before you see your special gift, I want to shower you with all my friendship and best wishes on your special day!</p>
+            
+            <div class="ribbon-wishes">
+                
+                <div class="wish-bubble">Wishing you endless happiness</div>
+                <div class="wish-bubble">May all your dreams come true</div>
+                <div class="wish-bubble">You deserve the world and more</div>
+                <div class="wish-bubble">Our friendship grows every day</div>
+                <div class="wish-bubble">You make my life complete</div>
+            </div>
+            
+            <button class="open-ribbon-btn" id="openRibbonBtn">Open Your Gift 💌</button>
+        </div>
+        <!-- Audio element for ribbon -->
+        <audio id="ribbonAudio" src="happy-birthday-254480.mp3" preload="auto"></audio>
+    </div>
+    
+    <!-- Custom Heart Cursor -->
+    <div class="heart-cursor"></div>
+    
+    <!-- Header -->
+    <header>
+        <h1>👫 Happy Birthday My Dearest Friend!</h1>
+        <p class="subtitle">எனக்கு கிடைத்ததிலேயே மிகவும் அருமையான தோழி ❤‍🩹
+</p>
+        <div class="floating-hearts"></div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>For You, My Best Friend</h2>
+            <p>On this special day, I want to remind you how incredibly amazing you are. Your smile lights up my world, your laughter is my favorite melody, and your friendship is the greatest gift I've ever received. Today is all about celebrating you - the most wonderful person in my life.</p>
+            <button class="confetti-button" id="surpriseBtn">Click for the Ultimate Surprise</button>
+        </div>
+        <!-- Audio element for surprise -->
+        <audio id="surpriseAudio" src="thaarame.mp3" preload="auto"></audio>
+    </section>
+    
+    <!-- Photo Gallery -->
+    <section class="photo-gallery">
+        <h2 class="gallery-title">Our Beautiful Memories Together</h2>
+        <div class="gallery-grid">
+            <!-- Replace these with actual images of your friend -->
+            <div class="gallery-item">
+                <img src="graphics-png.jpg" alt="Beautiful smile">
+                <div class="gallery-caption">Fight INsta Gibili</div>
+            </div>
+            <div class="gallery-item">
+                <img src="gibili-02.jpg" alt="Laughing together">
+                <div class="gallery-caption">Our Gibili Images</div>
+            </div>
+            <div class="gallery-item">
+                <img src="amour-cakes.jpeg" alt="Closeup portrait">
+                <div class="gallery-caption">Our First Trip</div>
+            </div>
+           
+        </div>
+    </section>
+    
+    <!-- Friendship Messages -->
+    <section class="friendship-messages">
+        <div class="messages-container">
+            <div class="message">
+                <h3>Why I Value Our Friendship</h3>
+                <p>Your kindness touches everything around you. Your intelligence inspires me daily. The way you care for others shows your beautiful heart. Your strength in facing challenges amazes me. And that smile - it could light up the darkest night.</p>
+            </div>
+            <div class="message">
+                <h3>My Promise to You</h3>
+                <p>I promise to always be your biggest supporter, your shoulder to lean on, and your partner in every adventure. I'll cherish our friendship, respect you, and be there for you more with each passing day. You're my today and all of my tomorrows.</p>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- NEW: Friendship Quotes Section -->
+    <section class="friendship-quotes">
+        <div class="quote-container">
+            <div class="quote">
+                "A real friend is one who walks in when the rest of the world walks out."
+            </div>
+            <p class="quote-author"></p>
+            
+           
+    </section>
+    
+    <!-- NEW: Friendship Qualities Section -->
+    <section class="friendship-qualities">
+        <h2 class="gallery-title">What Makes You An Amazing Friend</h2>
+        <div class="qualities-grid">
+            <div class="quality-card">
+                <div class="quality-icon">💖</div>
+                <h3>Kind Heart</h3>
+                <p>Your compassion and empathy for others is one of your most beautiful qualities. You always know how to make people feel better.</p>
+            </div>
+            <div class="quality-card">
+                <div class="quality-icon">🤗</div>
+                <h3>Supportive Nature</h3>
+                <p>You're always there when I need someone to talk to, offering comfort and understanding without judgment.</p>
+            </div>
+            <div class="quality-card">
+                <div class="quality-icon">😄</div>
+                <h3>Infectious Laughter</h3>
+                <p>Your sense of humor and ability to find joy in the little things makes every moment with you special.</p>
+            </div>
+           
+        </div>
+    </section>
+    
+    <!-- Special Features -->
+    <section class="special-features">
+        <h2>Special Features Just For You</h2>
+        <p>Here are some exclusive elements I've created to make your day extra special</p>
+        
+        <div class="features-grid">
+            <div class="feature">
+                <div class="feature-icon">🎁</div>
+                <h3>Ultimate Gift Box</h3>
+                <p>The surprise button reveals an exclusive emotional experience crafted with all my friendship.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">❤️</div>
+                <h3>Heart Cursor</h3>
+                <p>Notice how the cursor turns into a heart? That's how you make me feel - all love and friendship.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✨</div>
+                <h3>Golden Memories</h3>
+                <p>The surprise page contains golden animations symbolizing how precious you are to me.</p>
+            </div>
+           
+        </div>
+    </section>
+    
+    <!-- Memory Timeline -->
+    <section class="timeline">
+        <h2 class="gallery-title">Our Journey Together</h2>
+        
+        <div class="timeline-item">
+            <div class="timeline-date">First Met</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>The Day Everything Changed</h3>
+                <p>From the moment I first talked to you, I felt there was something special about you. Your energy, your smile, the way you carry yourself, and the way you talk — it all pulled me in. That’s when I got your Instagram ID.</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-date">First Date</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Nervous Excitement</h3>
+                <p>Remember how we both communicate in the college Canteen & you know we ate Lays!</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-date">Your Gift For Me!</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Cutefull Movements</h3>
+                <p>During my exams, you bought me a pen and some pencils, that moment is still a sweet memory in my heart.</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-date">Today</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+                <h3>Your Special Day</h3>
+                <p>Today is another special day in your amazing life. I know we haven’t talked much these past few days, but I’ve been holding a lot in my heart, waiting for the right moment to share it.
+</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-heart">❤️</div>
+        <h3>Happy Birthday My Dearest Friend</h3>
+        <p>This website is just a small gift of how much you mean to me.</p>
+        <p>May your day be as beautiful as you are.</p>
+        <p>With all my friendship,</p>
+        <h1><strong>Your Lakshmanan</strong></h1>
+    </footer>
+    
+    <!-- Ultimate Surprise Modal -->
+    <div class="surprise-modal" id="surpriseModal">
+        <div class="floating-hearts-modal" id="floatingHearts"></div>
+        <div class="surprise-container">
+            <button class="close-surprise" id="closeSurprise">✕</button>
+            
+            <div class="surprise-header">
+                <h2>To The Best Friend of My Life</h2>
+                <p>This is my heart speaking to yours...</p>
+            </div>
+            
+            <div class="surprise-content">
+                <p>My dearest friend,</p>
+                
+                <div class="surprise-letter">
+                    <p>
+                        கடந்த சில நாட்களாக நாம் அதிகமாக பேசவில்லை, ஆனால் என் மனதில் நிறைய உணர்வுகள் காத்துக் கொண்டிருக்கின்றன, அதை சொல்ல சரியான நேரம் தேடிக் கொண்டிருக்கிறேன். நீ எனக்குப் மிகவும் முக்கியமானவள், உன் அன்பையும் அமைதியையும் நான் மிகவும் நினைக்கிறேன். பிறந்தநாள் நல்வாழ்த்துகள் — நீ என் உலகத்தை ஒளிரச் செய்கிறாய்.
+
+                    </p>
+                    
+                    
+                    <p style="margin-top: 1rem;">Forever your friend,</p>
+                    <p>Lakshmanan</p>
+                </div>
+                
+                <div class="memory-box">
+                    <h3>Our Most Precious Moments</h3>
+                    <div class="surprise-images">
+                        <img src="original.jpg" alt="Special moment">
+                        <img src="nitro.jpg" alt="Romantic dinner">
+                        <img src="nitro.jpg" alt="Beautiful portrait">
+                        <img src="id-card.jpg" alt="College ID">
+                    </div>
+                </div>
+                
+                <div class="memory-box">
+                    <h3>உனக்கான ஓர் அழகிய கவிதை 💝</h3>
+                    <p>அலைகிறது எனது கண்கள் உன்னை தேடி 👀💫<br>
+
+பிறகு நீ தான் என்பதை நினைத்து 💭❤<br>
+
+சுழல்வது பூமியா இல்லை உந்தன் நினைவுகளா? எனக்குள்! 🌍💞<br>
+
+நம் இருவரின் உணர்வும் ஒன்றாயினும் 💫🤝<br>
+ஒருவரையொருவர் நட்பை சொல்லிக்கொள்ளாமல் <br>
+நடனம் ஆடுகிறோம் 💃🕺✨<br>
+
+ஏனால் நாம் இருவர் வாழ்வதும் வெவ்வேறு உலகம் 🌌🌙<br>
+
+அதனால் காலத்தின் கண்களில் படாமல் என்னை ஒரு முறையாவது கண்டுகொண்டு செல்வாயா ⏳🤍<br>
+
+காத்திருக்கிறேன் உனக்காக 💌🌠<br>
+</p>
+                </div>
+                
+                <!-- NEW: Feedback Button in Surprise Modal -->
+                <div class="memory-box" style="text-align: center;">
+                    <h3>Your Thoughts Matter</h3>
+                    <p>I put a lot of effort into creating this special birthday surprise for you. If you'd like to share any feedback or just want to reconnect, I'd love to hear from you.</p>
+                    <button class="feedback-button" id="feedbackBtn">Share Your Feedback With Lakshmanan</button>
+                </div>
+            </div>
+            
+            <div class="surprise-footer">
+                <p>I value our friendship more than words can express</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Ribbon Overlay
+        document.getElementById('openRibbonBtn').addEventListener('click', function() {
+            document.getElementById('ribbonOverlay').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            
+            // Play ribbon audio
+            const ribbonAudio = document.getElementById('ribbonAudio');
+            ribbonAudio.currentTime = 0;
+            ribbonAudio.volume = 1.0;
+            ribbonAudio.play().catch(error => {
+                console.error("Ribbon audio playback failed:", error);
+            });
+            
+            // Create some confetti to celebrate opening
+            for (let i = 0; i < 50; i++) {
+                createConfetti();
+            }
+        });
+        
+        // Initially disable scrolling until ribbon is opened
+        document.body.style.overflow = 'hidden';
+        
+        // Custom Heart Cursor
+        document.addEventListener('mousemove', function(e) {
+            const cursor = document.querySelector('.heart-cursor');
+            cursor.style.left = e.pageX + 'px';
+            cursor.style.top = e.pageY + 'px';
+            
+            // Create trailing hearts
+            if (Math.random() > 0.7) {
+                const heart = document.createElement('div');
+                heart.className = 'trailing-heart';
+                heart.style.left = e.pageX + 'px';
+                heart.style.top = e.pageY + 'px';
+                document.body.appendChild(heart);
+                
+                setTimeout(() => {
+                    heart.remove();
+                }, 1000);
+            }
+            
+            // Create golden particles occasionally
+            if (Math.random() > 0.9) {
+                createGoldParticle(e.pageX, e.pageY);
+            }
+        });
+        
+        function createGoldParticle(x, y) {
+            const particle = document.createElement('div');
+            particle.className = 'gold-particle';
+            particle.style.left = x + 'px';
+            particle.style.top = y + 'px';
+            particle.style.opacity = Math.random() * 0.5 + 0.5;
+            particle.style.transform = `scale(${Math.random() * 0.5 + 0.5})`;
+            document.body.appendChild(particle);
+            
+            const size = Math.random() * 8 + 2;
+            particle.style.width = size + 'px';
+            particle.style.height = size + 'px';
+            
+            const animation = particle.animate([
+                { transform: `translate(0, 0) scale(1)`, opacity: 1 },
+                { transform: `translate(${Math.random() * 100 - 50}px, ${Math.random() * -100 - 50}px) scale(0)`, opacity: 0 }
+            ], {
+                duration: Math.random() * 2000 + 1000,
+                easing: 'cubic-bezier(0.1, 0.8, 0.9, 1)'
+            });
+            
+            animation.onfinish = () => particle.remove();
+        }
+        
+        // Confetti Button - Opens Surprise Modal
+        document.getElementById('surpriseBtn').addEventListener('click', function() {
+            // Create confetti effect
+            for (let i = 0; i < 150; i++) {
+                createConfetti();
+            }
+            
+            // Show surprise modal
+            const modal = document.getElementById('surpriseModal');
+            modal.classList.add('active');
+            
+            // Play surprise audio
+            const surpriseAudio = document.getElementById('surpriseAudio');
+            surpriseAudio.currentTime = 0;
+            surpriseAudio.volume = 1.0;
+            surpriseAudio.play().catch(error => {
+                console.error("Surprise audio playback failed:", error);
+            });
+            
+            // Create floating hearts in modal
+            createModalHearts();
+            
+            // Disable scrolling when modal is open
+            document.body.style.overflow = 'hidden';
+        });
+        
+        // Close surprise modal
+        document.getElementById('closeSurprise').addEventListener('click', function() {
+            const modal = document.getElementById('surpriseModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            
+            // Pause surprise audio when closing
+            const surpriseAudio = document.getElementById('surpriseAudio');
+            surpriseAudio.pause();
+        });
+        
+        // NEW: Feedback Button
+        document.getElementById('feedbackBtn').addEventListener('click', function() {
+            alert("Thank you for considering sharing your feedback! Lakshmanan would be so happy to hear from you. You can reach out to him directly through your usual communication channels. Your thoughts mean the world to him!");
+        });
+        
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * window.innerWidth + 'px';
+            confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 70%)`;
+            confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+            confetti.style.width = Math.random() * 10 + 5 + 'px';
+            confetti.style.height = Math.random() * 10 + 5 + 'px';
+            document.body.appendChild(confetti);
+            
+            const animation = confetti.animate([
+                { top: '-10px', opacity: 1 },
+                { top: window.innerHeight + 'px', opacity: 0 }
+            ], {
+                duration: Math.random() * 3000 + 2000,
+                easing: 'cubic-bezier(0.1, 0.8, 0.9, 1)'
+            });
+            
+            animation.onfinish = () => confetti.remove();
+        }
+        
+        // Floating hearts in header
+        function createFloatingHearts() {
+            const header = document.querySelector('header');
+            const heart = document.createElement('div');
+            heart.className = 'floating-heart';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            header.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+        
+        // Create initial floating hearts
+        for (let i = 0; i < 10; i++) {
+            setTimeout(createFloatingHearts, i * 300);
+        }
+        
+        // Continuous floating hearts
+        setInterval(createFloatingHearts, 1000);
+        
+        // Floating hearts for modal
+        function createModalHearts() {
+            const container = document.getElementById('floatingHearts');
+            
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'floating-heart-modal';
+                    heart.style.left = Math.random() * 100 + '%';
+                    heart.style.fontSize = Math.random() * 1.5 + 1 + 'rem';
+                    heart.style.animationDuration = Math.random() * 10 + 10 + 's';
+                    heart.style.animationDelay = Math.random() * 5 + 's';
+                    heart.textContent = Math.random() > 0.5 ? '❤️' : '✨';
+                    container.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 15000);
+                }, i * 300);
+            }
+        }
+        
+        // Add some style for floating hearts and confetti
+        const style = document.createElement('style');
+        style.textContent = `
+            .floating-heart {
+                position: absolute;
+                width: 20px;
+                height: 20px;
+                background-color: rgba(255, 255, 255, 0.7);
+                clip-path: path('M10,6 Q10,0 15,0 T20,6 Q20,10 10,16 Q0,10 0,6 Q0,0 5,0 T10,6 Z');
+                animation: float-up linear infinite;
+                z-index: 0;
+            }
+            
+            @keyframes float-up {
+                to { transform: translateY(-100vh); }
+            }
+            
+            .confetti {
+                position: fixed;
+                top: -10px;
+                border-radius: 2px;
+                z-index: 999;
+            }
+            
+            .trailing-heart {
+                position: absolute;
+                width: 10px;
+                height: 10px;
+                background-color: var(--primary);
+                clip-path: path('M10,6 Q10,0 15,0 T20,6 Q20,10 10,16 Q0,10 0,6 Q0,0 5,0 T10,6 Z');
+                transform: scale(0);
+                animation: heart-fade 1s forwards;
+                z-index: 999;
+            }
+            
+            @keyframes heart-fade {
+                0% { transform: scale(0); opacity: 1; }
+                100% { transform: scale(1); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Feature hover effects
+        document.querySelector('.feature:nth-child(3)').addEventListener('mouseover', function() {
+            const rect = this.getBoundingClientRect();
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    createGoldParticle(
+                        rect.left + Math.random() * rect.width,
+                        rect.top + Math.random() * rect.height
+                    );
+                }, i * 100);
+            }
+        });
+    </script>
+</body>
+</html>
